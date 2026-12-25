@@ -40,7 +40,7 @@ Tekan tombol **★ CHEAT** (bisa digeser) untuk membuka panel cheat berbahasa In
 
 ## Instalasi dan cara pakai
 
-1. Unduh **SonicUnleashed-v1.0.0.apk** dari repo ini.
+1. Unduh **SonicUnleashed-v1.0.0.apk** dari tab Releases repo ini.
 2. Buka APK dan ikuti petunjuk pemasangan Android.
 3. Mainkan langsung, tidak perlu internet dan tidak perlu login.
 
